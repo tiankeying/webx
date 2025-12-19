@@ -1,101 +1,144 @@
 <template>
   <div>
     <section class="section">
-     <div class="webx-ecosystem-updates">
-       <!-- <h2>{{ $t('contactsPage.webxEcosystemUpdates') }}</h2> -->
-     
-        <h2>{{ $t('contactsPage.webxEcosystemUpdates') }}</h2>
+      <div class="webx-ecosystem-updates">
+        <!-- <h2>{{ $t('contactsPage.webxEcosystemUpdates') }}</h2> -->
 
-    <!-- Your content here -->
+        <h2>{{ $t("contactsPage.webxEcosystemUpdates") }}</h2>
 
-    <!-- Tooltip Image with Hover Effect -->
-    <div class="more-wrapper" @mouseover="showTooltip = true" @mouseleave="showTooltip = false"  @click="openWebxBusiness">
-      <img
-        :src="showTooltip ? moreBlack : more"
-        alt="more"
-        class="more-icon"
-      />
-      <div v-if="showTooltip" class="tooltip">
-        More
-        <span class="tooltip-arrow"></span>
+        <!-- Your content here -->
+
+        <!-- Tooltip Image with Hover Effect -->
+        <div
+          class="more-wrapper"
+          @mouseover="showTooltip = true"
+          @mouseleave="showTooltip = false"
+          @click="openWebxBusiness"
+        >
+          <img
+            :src="showTooltip ? moreBlack : more"
+            alt="more"
+            class="more-icon"
+          />
+          <div v-if="showTooltip" class="tooltip">
+            More
+            <span class="tooltip-arrow"></span>
+          </div>
+        </div>
       </div>
-    </div>
-     </div>
       <div class="card-container container1">
         <div class="card1 large">
-          <div class="h3">{{ $t('contactsPage.trillionDollarSurge') }}</div>
+          <div class="h3">{{ $t("contactsPage.trillionDollarSurge") }}</div>
           <div class="data">
-            <div class="data-left">{{ $t('ecosystemPage.webxBusiness') }}</div>
+            <div class="data-left">{{ $t("ecosystemPage.webxBusiness") }}</div>
             <div class="data-right">
-              {{ $t('contactsPage.dateMay302025') }}
+              {{ $t("contactsPage.dateMay302025") }}
             </div>
           </div>
-          <div class="title">{{ $t('contactsPage.digitalEconomyEra') }}</div>
+          <div class="title">{{ $t("contactsPage.digitalEconomyEra") }}</div>
         </div>
-        <div class="card1-img1"><img src="../../assets/index/配图3.png" alt="Ecosystem Image"
-            @click="handleImageClick(ecosystemLinks.link3)" style="cursor: pointer;" /></div>
+        <div class="card1-img1">
+          <img
+            src="../../assets/index/配图3.png"
+            alt="Ecosystem Image"
+            @click="handleImageClick(ecosystemLinks.link3)"
+            style="cursor: pointer"
+          />
+        </div>
       </div>
-
 
       <div class="card-container container2">
         <div class="card1 large">
-          <div class="h3">{{ $t('contactsPage.coreOfCVAS') }}</div>
+          <div class="h3">{{ $t("contactsPage.coreOfCVAS") }}</div>
           <div class="data">
-            <div class="data-left">{{ $t('ecosystemPage.webxBusiness') }}</div>
+            <div class="data-left">{{ $t("ecosystemPage.webxBusiness") }}</div>
             <div class="data-right">
-              {{ $t('contactsPage.dateMay282025') }}
+              {{ $t("contactsPage.dateMay282025") }}
             </div>
           </div>
-          <div class="title">{{ $t('contactsPage.webxBusinessDescription') }}</div>
+          <div class="title">
+            {{ $t("contactsPage.webxBusinessDescription") }}
+          </div>
         </div>
-        <div class="card1-img1"><img src="../../assets/index/配图1.png" alt="Ecosystem Image"
-            @click="handleImageClick(ecosystemLinks.link1)" style="cursor: pointer;" /></div>
+        <div class="card1-img1">
+          <img
+            src="../../assets/index/配图1.png"
+            alt="Ecosystem Image"
+            @click="handleImageClick(ecosystemLinks.link1)"
+            style="cursor: pointer"
+          />
+        </div>
       </div>
 
       <div class="card-container container3">
         <div class="card1 large">
-          <div class="h3 h3-h">{{ $t('contactsPage.howCompaniesLeverageCVAS') }}</div>
+          <div class="h3 h3-h">
+            {{ $t("contactsPage.howCompaniesLeverageCVAS") }}
+          </div>
           <div class="data">
-            <div class="data-left">{{ $t('ecosystemPage.webxBusiness') }}</div>
+            <div class="data-left">{{ $t("ecosystemPage.webxBusiness") }}</div>
             <div class="data-right">
-              {{ $t('contactsPage.dateJun182025') }}
+              {{ $t("contactsPage.dateJun182025") }}
             </div>
           </div>
-          <div class="title">{{ $t('contactsPage.cvasCommercialSuccess') }}</div>
+          <div class="title">
+            {{ $t("contactsPage.cvasCommercialSuccess") }}
+          </div>
         </div>
-        <div class="card1-img"><img src="../../assets/index/配图2.png" alt="Ecosystem Image"
-            @click="handleImageClick(ecosystemLinks.link2)" style="cursor: pointer;" /></div>
+        <div class="card1-img">
+          <img
+            src="../../assets/index/配图2.png"
+            alt="Ecosystem Image"
+            @click="handleImageClick(ecosystemLinks.link2)"
+            style="cursor: pointer"
+          />
+        </div>
       </div>
     </section>
 
-
     <section class="section">
-      <h2>{{ $t('contactsPage.webxUpdates') }}</h2>
+      <h2>{{ $t("contactsPage.webxUpdates") }}</h2>
       <div class="card2-container">
         <div class="card2">
           <img src="../../assets/index/插图1(1).png" alt="WebX Update 1" />
-          <div class="card2-h3">{{ $t('contactsPage.consumerCentricEconomy') }}</div>
+          <div class="card2-h3">
+            {{ $t("contactsPage.consumerCentricEconomy") }}
+          </div>
           <!-- <div class="span card-p2">{{ $t('contactsPage.dateMay2225') }}</div> -->
-          <div class="span card-p2" :class="[locale === 'en' ? 'author-text-en1' : 'author-text-zh1']">
-            <span style=" white-space: pre-line;">{{ formattedBySummerZhen('contactsPage.dateMay2225')
+          <div
+            class="span card-p2"
+            :class="[locale === 'en' ? 'author-text-en1' : 'author-text-zh1']"
+          >
+            <span style="white-space: pre-line">{{
+              formattedBySummerZhen("contactsPage.dateMay2225")
             }}</span>
           </div>
         </div>
         <div class="card2">
           <img src="../../assets/index/插图2(1).png" alt="WebX Update 2" />
-          <div class="h3">{{ $t('contactsPage.revolutionizingDigitalPayments') }}</div>
+          <div class="h3">
+            {{ $t("contactsPage.revolutionizingDigitalPayments") }}
+          </div>
           <!-- <div class="span card-p2">{{ $t('contactsPage.dateMay102025') }}</div> -->
-          <div class="span card-p2" :class="[locale === 'en' ? 'author-text-en1' : 'author-text-zh1']">
-            <span style=" white-space: pre-line;">{{ formattedBySummerZhen('contactsPage.dateMay102025')
+          <div
+            class="span card-p2"
+            :class="[locale === 'en' ? 'author-text-en1' : 'author-text-zh1']"
+          >
+            <span style="white-space: pre-line">{{
+              formattedBySummerZhen("contactsPage.dateMay102025")
             }}</span>
           </div>
         </div>
         <div class="card2">
           <img src="../../assets/index/插图3(1).png" alt="WebX Update 3" />
-          <div class="h3">{{ $t('contactsPage.buildingRWA') }}</div>
+          <div class="h3">{{ $t("contactsPage.buildingRWA") }}</div>
           <!-- <div class="span card-p2">{{ $t('contactsPage.dateMay052025') }}</div> -->
-          <div class="span card-p2" :class="[locale === 'en' ? 'author-text-en1' : 'author-text-zh1']">
-            <span style=" white-space: pre-line;">{{ formattedBySummerZhen('contactsPage.dateMay052025')
+          <div
+            class="span card-p2"
+            :class="[locale === 'en' ? 'author-text-en1' : 'author-text-zh1']"
+          >
+            <span style="white-space: pre-line">{{
+              formattedBySummerZhen("contactsPage.dateMay052025")
             }}</span>
           </div>
         </div>
@@ -103,72 +146,109 @@
     </section>
 
     <section class="section">
-      <h2>{{ $t('contactsPage.industryUpdates') }}</h2>
+      <h2>{{ $t("contactsPage.industryUpdates") }}</h2>
       <div class="card2-container">
         <div class="card2">
-          <img src="../../assets/index/插图1(2).png" alt="Industry 1" @click="handleImageClick(imageLinks.industry1)"
-            style="cursor: pointer;" />
-          <div class="h3">{{ $t('contactsPage.hongKongStablecoin') }}</div>
-          <div class="span card-p3" :class="[locale === 'en' ? 'author-text-en2' : 'author-text-zh2']">
-            <span style=" white-space: pre-line;">{{ formattedBySummerZhen('contactsPage.byBrandonKaeMarch242025')
+          <img
+            src="../../assets/index/插图1(2).png"
+            alt="Industry 1"
+            @click="handleImageClick(imageLinks.industry1)"
+            style="cursor: pointer"
+          />
+          <div class="h3">{{ $t("contactsPage.hongKongStablecoin") }}</div>
+          <div
+            class="span card-p3"
+            :class="[locale === 'en' ? 'author-text-en2' : 'author-text-zh2']"
+          >
+            <span style="white-space: pre-line">{{
+              formattedBySummerZhen("contactsPage.byBrandonKaeMarch242025")
             }}</span>
           </div>
         </div>
         <div class="card2">
-          <img src="../../assets/index/插图2(2).png" alt="Industry 2" @click="handleImageClick(imageLinks.industry2)"
-            style="cursor: pointer;" />
-          <div class="h3">{{ $t('contactsPage.stakingSectorOverview') }}</div>
-          <div class="span card-p3" :class="[locale === 'en' ? 'author-text-en2' : 'author-text-zh2']">
-            <span style=" white-space: pre-line;">{{ formattedBySummerZhen('contactsPage.coinGeckoMarch202024')
+          <img
+            src="../../assets/index/插图2(2).png"
+            alt="Industry 2"
+            @click="handleImageClick(imageLinks.industry2)"
+            style="cursor: pointer"
+          />
+          <div class="h3">{{ $t("contactsPage.stakingSectorOverview") }}</div>
+          <div
+            class="span card-p3"
+            :class="[locale === 'en' ? 'author-text-en2' : 'author-text-zh2']"
+          >
+            <span style="white-space: pre-line">{{
+              formattedBySummerZhen("contactsPage.coinGeckoMarch202024")
             }}</span>
           </div>
         </div>
         <div class="card2">
-          <img src="../../assets/index/插图3(2).png" alt="Industry 3" @click="handleImageClick(imageLinks.industry3)"
-            style="cursor: pointer;" />
-          <div class="h3">{{ $t('contactsPage.rwaReport') }}</div>
-          <div class="span card-p3" :class="[locale === 'en' ? 'author-text-en2' : 'author-text-zh2']">
-            <span style=" white-space: pre-line;">{{ formattedBySummerZhen('contactsPage.bySummerZhenMay212025')
+          <img
+            src="../../assets/index/插图3(2).png"
+            alt="Industry 3"
+            @click="handleImageClick(imageLinks.industry3)"
+            style="cursor: pointer"
+          />
+          <div class="h3">{{ $t("contactsPage.rwaReport") }}</div>
+          <div
+            class="span card-p3"
+            :class="[locale === 'en' ? 'author-text-en2' : 'author-text-zh2']"
+          >
+            <span style="white-space: pre-line">{{
+              formattedBySummerZhen("contactsPage.bySummerZhenMay212025")
             }}</span>
           </div>
         </div>
       </div>
     </section>
     <section class="section">
-      <h2>{{ $t('contactsPage.hubShowcase') }}</h2>
+      <h2>{{ $t("contactsPage.hubShowcase") }}</h2>
     </section>
 
     <section class="section hub-showcase">
-      <video ref="videoPlayer" class="rounded-video" loop :muted="isMuted" playsinline @ended="isPlaying = false">
-        <source src="../../assets/index/0a0a0e804f804ba4e109f3fcb4cd34a8.mp4" type="video/mp4">
-        {{ $t('contactsPage.videoNotSupported') }}
+      <video
+        ref="videoPlayer"
+        poster="../../assets/index/视频封面.jpg"
+        class="rounded-video"
+        loop
+        :muted="isMuted"
+        playsinline
+        @ended="isPlaying = false"
+      >
+        <source
+          src="../../assets/0a0a0e804f804ba4e109f3fcb4cd34a8.mp4"
+          type="video/mp4"
+        />
+        {{ $t("contactsPage.videoNotSupported") }}
       </video>
 
       <div class="video-overlay" @click="togglePlayPause">
-        <img :src="isPlaying ? playIcon : pauseIcon" alt="Play/Pause Button" class="play-pause-btn"
-          :class="{ 'clicked': isAnimating }" />
+        <img
+          :src="isPlaying ? playIcon : pauseIcon"
+          alt="Play/Pause Button"
+          class="play-pause-btn"
+          :class="{ clicked: isAnimating }"
+        />
         <!-- 可以添加一个静音按钮 -->
         <button @click.stop="toggleMute" class="mute-btn">
-          {{ isMuted ? '🔇' : '🔊' }}
+          {{ isMuted ? "🔇" : "🔊" }}
         </button>
       </div>
     </section>
-
   </div>
 </template>
 <script setup>
-
-import { ref, onMounted, computed } from 'vue';
-import { useI18n } from 'vue-i18n'
-import playIcon from '../../assets/index/播放.png';
-import pauseIcon from '../../assets/index/暂停.png';
-import more from '../../assets/index/更多.png';
-import moreBlack from '../../assets/index/更多黑.png';
-const { t } = useI18n()
+import { ref, onMounted, computed } from "vue";
+import { useI18n } from "vue-i18n";
+import playIcon from "../../assets/index/播放.png";
+import pauseIcon from "../../assets/index/暂停.png";
+import more from "../../assets/index/更多.png";
+import moreBlack from "../../assets/index/更多黑.png";
+const { t } = useI18n();
 const videoPlayer = ref(null);
 const isPlaying = ref(false);
 const isAnimating = ref(false);
-const { locale } = useI18n()
+const { locale } = useI18n();
 
 const isMuted = ref(true);
 
@@ -182,14 +262,13 @@ const toggleMute = () => {
   }
 };
 
-
 // 通用的替换逗号为换行符函数
 function formattedBySummerZhen(key) {
-  const text = t(key)
-  if (typeof text === 'string') {
-    return text.replace(',', '\n')
+  const text = t(key);
+  if (typeof text === "string") {
+    return text.replace(",", "\n");
   }
-  return text
+  return text;
 }
 
 const togglePlayPause = () => {
@@ -210,36 +289,42 @@ const togglePlayPause = () => {
 // 图片点击跳转函数
 const handleImageClick = (url) => {
   if (url) {
-    window.open(url, '_blank');
+    window.open(url, "_blank");
   }
 };
 
 // 定义每张图片对应的跳转链接
 const imageLinks = {
-  industry1: 'https://www.techflowpost.com/article/detail_26772.html?utm_source=substack&utm_medium=email', // RWA报告链接
-  industry2: 'https://www.wublock123.com/article/47/45023?utm_source=substack&utm_medium=email', // 香港稳定币相关链接
-  industry3: 'https://reports.tiger-research.com/p/maple-finance-onchain-asset-management-chn?utm_source=substack&utm_medium=email', // 质押行业概览链接
+  industry1:
+    "https://www.techflowpost.com/article/detail_26772.html?utm_source=substack&utm_medium=email", // RWA报告链接
+  industry2:
+    "https://www.wublock123.com/article/47/45023?utm_source=substack&utm_medium=email", // 香港稳定币相关链接
+  industry3:
+    "https://reports.tiger-research.com/p/maple-finance-onchain-asset-management-chn?utm_source=substack&utm_medium=email", // 质押行业概览链接
 };
 
 // 添加生态系统更新部分的链接
 const ecosystemLinks = {
-  link1: 'https://medium.com/@WebXBusiness/behind-the-algorithm-how-webx-business-delivers-ai-powered-personalized-d4c1b191d5ce',
-  link2: 'https://medium.com/@WebXBusiness/why-we-prefer-value-added-consumption-6e7b8edb3486',
-  link3: 'https://medium.com/@WebXBusiness/webx-business-blending-multicultural-consumer-scenarios-in-a-globalized-strategy-133841819ba1'
+  link1:
+    "https://medium.com/@WebXBusiness/behind-the-algorithm-how-webx-business-delivers-ai-powered-personalized-d4c1b191d5ce",
+  link2:
+    "https://medium.com/@WebXBusiness/why-we-prefer-value-added-consumption-6e7b8edb3486",
+  link3:
+    "https://medium.com/@WebXBusiness/webx-business-blending-multicultural-consumer-scenarios-in-a-globalized-strategy-133841819ba1",
 };
 
 const openWebxBusiness = () => {
-  window.open('https://medium.com/@WebXBusiness/', '_blank') // 新标签页打开
+  window.open("https://medium.com/@WebXBusiness/", "_blank"); // 新标签页打开
   // 或者：
   // window.location.href = 'https://b.webx.ai' // 当前页打开
-}
+};
 
 onMounted(() => {
   if (videoPlayer.value) {
-    videoPlayer.value.addEventListener('play', () => {
+    videoPlayer.value.addEventListener("play", () => {
       isPlaying.value = true;
     });
-    videoPlayer.value.addEventListener('pause', () => {
+    videoPlayer.value.addEventListener("pause", () => {
       isPlaying.value = false;
     });
     // 初始状态检查，如果视频自动播放，则设置isPlaying为true
@@ -249,7 +334,7 @@ onMounted(() => {
   }
 });
 
-console.log('Ecosystem page loaded')
+console.log("Ecosystem page loaded");
 </script>
 
 <style lang="scss" scoped>
@@ -287,32 +372,32 @@ console.log('Ecosystem page loaded')
 .card-container.container1 .card1 .h3 {
   width: 726px;
   font-family: Source Han Sans SC;
-font-weight: bold;
-font-size: 24px;
-color: #000000;
+  font-weight: bold;
+  font-size: 24px;
+  color: #000000;
   // height: 60px;
 }
 
 /* 第二个 .h3 的特定样式 */
 .card-container.container2 .card1 .h3 {
   width: 646px;
-   font-family: Source Han Sans SC;
-font-weight: bold;
-font-size: 24px;
-color: #000000;
-white-space: pre-wrap; 
-margin-bottom: 36px;
+  font-family: Source Han Sans SC;
+  font-weight: bold;
+  font-size: 24px;
+  color: #000000;
+  white-space: pre-wrap;
+  margin-bottom: 36px;
   // height: 59px;
 }
 
 /* 第三个 .h3 的特定样式 */
 .card-container.container3 .card1 .h3 {
   width: 726px;
-   font-family: Source Han Sans SC;
-font-weight: bold;
-font-size: 24px;
-color: #000000;
-margin-bottom: 65px;
+  font-family: Source Han Sans SC;
+  font-weight: bold;
+  font-size: 24px;
+  color: #000000;
+  margin-bottom: 65px;
   // height: 59px;
 }
 
@@ -325,7 +410,7 @@ margin-bottom: 65px;
   width: 179.3px;
   height: 49px;
   // padding: 10px;
-  background: #F2F2F2;
+  background: #f2f2f2;
   opacity: 1;
   font-family: Source Han Sans SC;
   font-weight: bold;
@@ -372,9 +457,8 @@ margin-bottom: 65px;
 
 /* 第三个 .h3 的特定样式 */
 .card-container.container3 .card1 .title {
-  white-space: pre-wrap; 
+  white-space: pre-wrap;
 }
-
 
 .card1,
 .card2 {
@@ -382,17 +466,16 @@ margin-bottom: 65px;
   flex: 1 1 30%;
   box-sizing: border-box;
   background: #fff;
-  
 }
 
-.card1-img img,.card1-img1 img {
+.card1-img img,
+.card1-img1 img {
   cursor: pointer;
   width: 505px;
   height: 243px;
   transition: transform 0.3s ease;
   // border-radius: 20px;
 }
-
 
 .card1-img img:hover,
 .card1-img1 img:hover {
@@ -419,10 +502,10 @@ margin-bottom: 65px;
   border: 1px solid transparent;
 }
 
-.card2-container  .card2-h3 {
+.card2-container .card2-h3 {
   margin-top: 34px;
   width: 418px;
-  border:1px solid transparent;
+  border: 1px solid transparent;
   font-family: Source Han Sans SC;
   font-weight: bold;
   font-size: 24px;
@@ -438,10 +521,9 @@ margin-bottom: 65px;
 }
 
 .card2-container .h3 {
-  
   margin-top: 34px;
   width: 416px;
-  border:1px solid transparent;
+  border: 1px solid transparent;
   font-family: Source Han Sans SC;
   font-weight: bold;
   font-size: 24px;
@@ -461,7 +543,6 @@ margin-bottom: 65px;
   font-weight: bold;
   font-size: 18px;
   color: #808080;
-  
 }
 
 .card2-container .card-p2 {
@@ -472,21 +553,21 @@ margin-bottom: 65px;
 .card2-container .card-p3 {
   margin-top: 30px;
 }
-.author-text-en1{
-line-height: 16px;
-transform: translateY(10px);
-border: 1px solid transparent;
+.author-text-en1 {
+  line-height: 16px;
+  transform: translateY(10px);
+  border: 1px solid transparent;
 }
-.author-text-cn1{ 
+.author-text-cn1 {
   line-height: 24px;
 }
 
-.author-text-en2{
-line-height: 14px;
-transform: translateY(10px);
-border: 1px solid transparent;
+.author-text-en2 {
+  line-height: 14px;
+  transform: translateY(10px);
+  border: 1px solid transparent;
 }
-.author-text-cn2{ 
+.author-text-cn2 {
   line-height: 24px;
 }
 
@@ -541,6 +622,7 @@ border: 1px solid transparent;
   height: 749px;
   cursor: pointer;
   display: block; // 移除视频底部的空白间隙
+  // object-fit: contain;
 }
 
 .video-overlay {
@@ -600,7 +682,11 @@ border: 1px solid transparent;
   height: 57.6px;
   border: none;
   border-radius: 50%;
-  background: linear-gradient(135deg, rgba(84, 120, 141, 0.8), rgba(84, 120, 141, 0.6));
+  background: linear-gradient(
+    135deg,
+    rgba(84, 120, 141, 0.8),
+    rgba(84, 120, 141, 0.6)
+  );
   backdrop-filter: blur(10px);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2),
     0 2.0006px 8.0006px rgba(0, 0, 0, 0.1),
@@ -639,7 +725,6 @@ border: 1px solid transparent;
   height: 84px;
   /* animation: breathe 2s ease-in-out infinite; */
   /* Remove this line */
-
 }
 
 /* 瞬间放大还原动画 */
@@ -687,16 +772,15 @@ border: 1px solid transparent;
   justify-content: space-between;
 }
 
-.webx-ecosystem-updates h2{
+.webx-ecosystem-updates h2 {
   width: 630px;
-// height: 48px;
-margin-bottom: 90px;
-border: 1px solid transparent;
-font-family: Alibaba PuHuiTi;
-font-weight: bold;
-font-size: 50px;
-color: #000000;
-
+  // height: 48px;
+  margin-bottom: 90px;
+  border: 1px solid transparent;
+  font-family: Alibaba PuHuiTi;
+  font-weight: bold;
+  font-size: 50px;
+  color: #000000;
 }
 
 .more-wrapper {
@@ -706,7 +790,7 @@ color: #000000;
   margin-top: 10px;
   // margin-right: 10px
 }
-.more-wrapper img{
+.more-wrapper img {
   width: 52px;
   height: 12px;
 }
@@ -723,7 +807,7 @@ color: #000000;
   font-size: 18px;
   white-space: nowrap;
   z-index: 1000;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   opacity: 0.95;
   pointer-events: none;
 }
@@ -737,7 +821,6 @@ color: #000000;
   border-left: 8px solid transparent;
   border-right: 8px solid transparent;
   border-top: 8px solid #000;
-  content: '';
+  content: "";
 }
-
 </style>

@@ -1,64 +1,94 @@
 <template>
   <div>
     <!-- 第一个盒子 -->
-    <div style="background: linear-gradient(180deg, rgba(242,224,172,0.5), rgba(255,255,255,0.5));">
+    <div
+      style="
+        background: linear-gradient(
+          180deg,
+          rgba(242, 224, 172, 0.5),
+          rgba(255, 255, 255, 0.5)
+        );
+      "
+    >
       <GradientRectangle />
     </div>
     <div class="homeConet">
       <!-- 第二个盒子 -->
-      <div class="homeConet2_text"><span>{{ $t('homePage.welcome') }}</span> {{ $t('homePage.ToWebx') }}</div>
+      <div class="homeConet2_text">
+        <span>{{ $t("homePage.welcome") }}</span> {{ $t("homePage.ToWebx") }}
+      </div>
       <div class="homeConet2">
-
         <div class="grid-container">
           <div class="grid-item1">
-            <p>{{ $t('homePage.smartEngine') }}</p>
+            <p>{{ $t("homePage.smartEngine") }}</p>
           </div>
           <div class="grid-item2">
-            <p>{{ $t('homePage.web3AlAccelerator') }}</p>
+            <p>{{ $t("homePage.web3AlAccelerator") }}</p>
           </div>
           <div class="grid-item3">
-            <p>{{ $t('homePage.digitalInfrastructurePioneer') }}</p>
+            <p>{{ $t("homePage.digitalInfrastructurePioneer") }}</p>
           </div>
           <div class="grid-item4">
-            <p style="margin: 0;line-height: 1.5; white-space: pre-wrap;">{{ $t('homePage.spanningEcommerce') }}</p>
+            <p style="margin: 0; line-height: 1.5; white-space: pre-wrap">
+              {{ $t("homePage.spanningEcommerce") }}
+            </p>
           </div>
           <div class="grid-item5">
-            <p>{{ $t('homePage.capitalIndustrySynergyHub') }}</p>
+            <p>{{ $t("homePage.capitalIndustrySynergyHub") }}</p>
           </div>
           <div class="grid-item6">
-            <p>{{ $t('homePage.trillionDollarMarketConnector') }}</p>
+            <p>{{ $t("homePage.trillionDollarMarketConnector") }}</p>
           </div>
         </div>
-
       </div>
       <!-- 第三个盒子 -->
       <div class="homeConet02">
-        <div class="homeConet02_text"> {{ $t('homePage.globalPresence') }} <span> {{ $t('homePage.global') }}</span> {{
-          $t('homePage.presence') }}</div>
+        <div class="homeConet02_text">
+          {{ $t("homePage.globalPresence") }}
+          <span> {{ $t("homePage.global") }}</span>
+          {{ $t("homePage.presence") }}
+        </div>
         <div class="homeConet03" ref="mapSectionRef">
           <div class="homeConetImg">
-            <img src="../../assets/index/地图.png" alt="World Map" class="homeConetImg-dot">
+            <img
+              src="../../assets/index/地图.png"
+              alt="World Map"
+              class="homeConetImg-dot"
+            />
           </div>
-          <div class="homeConet03_img-1">
-          </div>
+          <div class="homeConet03_img-1"></div>
           <div class="map-markers-overlay">
             <div class="map-marker" id="marker-europe">
-              <img src="../../assets/index/欧洲.png" alt="Europe"><span>{{ $t('homePage.europe') }}</span>
+              <img src="../../assets/index/欧洲.png" alt="Europe" /><span>{{
+                $t("homePage.europe")
+              }}</span>
             </div>
             <div class="map-marker" id="marker-us">
-              <img src="../../assets/index/美国.png" alt="US"><span>{{ $t('homePage.us') }}</span>
+              <img src="../../assets/index/美国.png" alt="US" /><span>{{
+                $t("homePage.us")
+              }}</span>
             </div>
             <div class="map-marker" id="marker-dubai">
-              <img src="../../assets/index/迪拜.png" alt="Dubai"><span>{{ $t('homePage.dubai') }}</span>
+              <img src="../../assets/index/迪拜.png" alt="Dubai" /><span>{{
+                $t("homePage.dubai")
+              }}</span>
             </div>
             <div class="map-marker" id="marker-malaysia">
-              <img src="../../assets/index/马来西亚.png" alt="Malaysia"><span>{{ $t('homePage.malaysia') }}</span>
+              <img
+                src="../../assets/index/马来西亚.png"
+                alt="Malaysia"
+              /><span>{{ $t("homePage.malaysia") }}</span>
             </div>
             <div class="map-marker" id="marker-hk">
-              <img src="../../assets/index/香港.png" alt="Hong Kong"><span>{{ $t('homePage.hongKongChina') }}</span>
+              <img src="../../assets/index/香港.png" alt="Hong Kong" /><span>{{
+                $t("homePage.hongKongChina")
+              }}</span>
             </div>
             <div class="map-marker" id="marker-mainland-china">
-              <img src="../../assets/index/中国.png" alt="Mainland China"><span>{{ $t('homePage.mainlandChina') }}</span>
+              <img
+                src="../../assets/index/中国.png"
+                alt="Mainland China"
+              /><span>{{ $t("homePage.mainlandChina") }}</span>
             </div>
           </div>
         </div>
@@ -69,69 +99,147 @@
 
       <!-- 第四个盒子 -->
       <div class="homeConet02">
-        <div class="homeConet03_text"> {{ $t('homePage.webx') }}<span> {{ $t('homePage.Ecosystem') }}</span> </div>
+        <div class="homeConet03_text">
+          {{ $t("homePage.webx") }}<span> {{ $t("homePage.Ecosystem") }}</span>
+        </div>
         <div class="homeConet04_box">
           <!-- WebX Business 模块 -->
           <div class="business-card1">
-            <BusinessCard :mainImage="businessMainImage" :floatingIcons="businessIcons" :showButton="false"
-            buttonText="WebX Business" :size="{ width: '512px', height: '600px' }" />
+            <BusinessCard
+              :mainImage="businessMainImage"
+              :floatingIcons="businessIcons"
+              :showButton="false"
+              buttonText="WebX Business"
+              :size="{ width: '512px', height: '600px' }"
+            />
           </div>
 
           <!-- WebX Game 模块 -->
           <div class="game-card1">
-            <BusinessCardR :mainImage="gameMainImage" :floatingIcons="gameIcons" :showButton="false"
-            buttonText="WebX Game" :size="{ width: '472px', height: '634px' }" />
+            <BusinessCardR
+              :mainImage="gameMainImage"
+              :floatingIcons="gameIcons"
+              :showButton="false"
+              buttonText="WebX Game"
+              :size="{ width: '472px', height: '634px' }"
+            />
           </div>
         </div>
         <div class="btn-box">
           <div class="btn-1" @click="openWebxBusiness">
-            <div class="text" style="text-align: justify;">{{ $t('ecosystemPage.webxBusiness') }}</div>
+            <div class="text" style="text-align: justify">
+              {{ $t("ecosystemPage.webxBusiness") }}
+            </div>
             <div class="jiantou1"></div>
           </div>
           <div class="btn-2" @click="openWebxGame">
-            <div class="text" style="text-align: justify;">{{ $t('ecosystemPage.webxGame') }}</div>
+            <div class="text" style="text-align: justify">
+              {{ $t("ecosystemPage.webxGame") }}
+            </div>
             <div class="jiantou2"></div>
           </div>
         </div>
       </div>
+      <!-- 第五个盒子媒体的视频 -->
+      <div class="homeConet05">
+        <div class="homeConet05_title">
+          <h2>{{ $t("home.我们的故事") }}</h2>
+        </div>
+        <section class="hub-showcase">
+          <video
+            ref="videoPlayer"
+            poster="../../assets/index/视频封面.jpg"
+            class="rounded-video"
+            loop
+            :muted="isMuted"
+            playsinline
+            @ended="isPlaying = false"
+          >
+            <source
+              src="../../assets/0a0a0e804f804ba4e109f3fcb4cd34a8.mp4"
+              type="video/mp4"
+            />
+            {{ $t("contactsPage.videoNotSupported") }}
+          </video>
+
+          <div class="video-overlay" @click="togglePlayPause">
+            <img
+              :src="isPlaying ? playIcon : pauseIcon"
+              alt="Play/Pause Button"
+              class="play-pause-btn"
+              :class="{ clicked: isAnimating }"
+            />
+            <!-- 可以添加一个静音按钮 -->
+            <button @click.stop="toggleMute" class="mute-btn">
+              {{ isMuted ? "🔇" : "🔊" }}
+            </button>
+          </div>
+        </section>
+      </div>
     </div>
   </div>
-
 </template>
 <script setup>
-import BusinessCard from '@/views/Common/BusinessCard.vue'
-import BusinessCardR from '@/views/Common/BusinessCardR.vue'
-import GradientRectangle from '../Common/GradientRectangle.vue'
-import { ref, onMounted, onUnmounted } from 'vue';
-
-
+import BusinessCard from "@/views/Common/BusinessCard.vue";
+import BusinessCardR from "@/views/Common/BusinessCardR.vue";
+import GradientRectangle from "../Common/GradientRectangle.vue";
+import { ref, onMounted, onUnmounted } from "vue";
+import playIcon from "../../assets/index/播放.png";
+import pauseIcon from "../../assets/index/暂停.png";
 // 导入图片
-import businessMainImage from '@/assets/index/插图：WebX Business.png'
-import gameMainImage from '@/assets/index/插图：WebX Game.png'
-import carIcon from '@/assets/index/汽车.png'
-import dressIcon from '@/assets/index/裙子.png'
-import cartIcon from '@/assets/index/购物车.png'
-import rocketIcon from '@/assets/index/火箭.png'
-import gameVideoIcon from '@/assets/index/游戏影片.png'
-import gameConsoleIcon from '@/assets/index/游戏机.png'
+import businessMainImage from "@/assets/index/插图：WebX Business.png";
+import gameMainImage from "@/assets/index/插图：WebX Game.png";
+import carIcon from "@/assets/index/汽车.png";
+import dressIcon from "@/assets/index/裙子.png";
+import cartIcon from "@/assets/index/购物车.png";
+import rocketIcon from "@/assets/index/火箭.png";
+import gameVideoIcon from "@/assets/index/游戏影片.png";
+import gameConsoleIcon from "@/assets/index/游戏机.png";
+
+const isMuted = ref(true);
+const isPlaying = ref(false);
+const isAnimating = ref(false);
+const videoPlayer = ref(null);
+
+// 切换静音状态的函数
+const toggleMute = () => {
+  if (videoPlayer.value) {
+    videoPlayer.value.muted = !videoPlayer.value.muted;
+    isMuted.value = videoPlayer.value.muted;
+  }
+};
+const togglePlayPause = () => {
+  if (videoPlayer.value) {
+    if (isPlaying.value) {
+      videoPlayer.value.pause();
+    } else {
+      videoPlayer.value.play();
+    }
+    // 触发动画
+    isAnimating.value = true;
+    setTimeout(() => {
+      isAnimating.value = false;
+    }, 1000); // 动画持续1秒
+  }
+};
 
 const openWebxGame = () => {
-  window.open('https://g.webx.ai', '_blank') // 新标签页打开
+  window.open("https://g.webx.ai", "_blank"); // 新标签页打开
   // 或者：
   // window.location.href = 'https://b.webx.ai' // 当前页打开
-}
+};
 
 const openWebxBusiness = () => {
-  window.open('https://b.webx.ai', '_blank') // 新标签页打开
+  window.open("https://b.webx.ai", "_blank"); // 新标签页打开
   // 或者：
   // window.location.href = 'https://b.webx.ai' // 当前页打开
-}
+};
 
 // Business Card 数据
 const businessIcons = ref([
-  { src: carIcon, className: 'car', alt: '汽车图标' },
-  { src: dressIcon, className: 'dress', alt: '裙子图标' },
-  { src: cartIcon, className: 'cart', alt: '购物车图标' }
+  { src: carIcon, className: "car", alt: "汽车图标" },
+  { src: dressIcon, className: "dress", alt: "裙子图标" },
+  { src: cartIcon, className: "cart", alt: "购物车图标" },
 ]);
 
 const mapSectionRef = ref(null);
@@ -143,16 +251,35 @@ onMounted(() => {
     root: null,
     threshold: 0.1,
   };
-
+  if (videoPlayer.value) {
+    videoPlayer.value.addEventListener("play", () => {
+      isPlaying.value = true;
+    });
+    videoPlayer.value.addEventListener("pause", () => {
+      isPlaying.value = false;
+    });
+    // 初始状态检查，如果视频自动播放，则设置isPlaying为true
+    if (videoPlayer.value.autoplay) {
+      isPlaying.value = true;
+    } else {
+      // If not autoplaying, ensure video is paused initially
+      videoPlayer.value.pause();
+      isPlaying.value = false;
+    }
+    // Set initial muted state based on video player's actual muted state
+    isMuted.value = videoPlayer.value.muted;
+  }
   mapObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
+    entries.forEach((entry) => {
       if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible'); // Add is-visible to the map container itself
+        entry.target.classList.add("is-visible"); // Add is-visible to the map container itself
         if (!markersAnimated.value) {
-          const markers = entry.target.querySelectorAll('.map-marker');
-          markers.forEach(marker => marker.classList.add('is-floating'));
-          const globalIcon = entry.target.querySelector('.global-connection-icon');
-          if (globalIcon) globalIcon.classList.add('is-floating'); // Also animate global icon
+          const markers = entry.target.querySelectorAll(".map-marker");
+          markers.forEach((marker) => marker.classList.add("is-floating"));
+          const globalIcon = entry.target.querySelector(
+            ".global-connection-icon"
+          );
+          if (globalIcon) globalIcon.classList.add("is-floating"); // Also animate global icon
           markersAnimated.value = true;
         }
       } else {
@@ -181,39 +308,37 @@ onUnmounted(() => {
 });
 
 const gameIcons = ref([
-  { src: rocketIcon, className: 'car2', alt: '火箭图标' },
-  { src: gameVideoIcon, className: 'dress2', alt: '游戏影片图标' },
-  { src: gameConsoleIcon, className: 'cart2', alt: '游戏机图标' }
+  { src: rocketIcon, className: "car2", alt: "火箭图标" },
+  { src: gameVideoIcon, className: "dress2", alt: "游戏影片图标" },
+  { src: gameConsoleIcon, className: "cart2", alt: "游戏机图标" },
 ]);
 
 // 手动定义39个点的位置、颜色和大小
 const dots = ref([
   // 示例数据，你需要替换为实际的39个点坐标
-  { x: 90, y: 270, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 125, y: 300, color: '#3126AE', size: 8, scale: 1 },
-  { x: 235, y: 302, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 220, y: 345, color: '#FF3366', size: 8, scale: 1 },
-  { x: 190, y: 400, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 270, y: 380, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 310, y: 245, color: '#3126AE', size: 8, scale: 1 },
-  { x: 290, y: 180, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 355, y: 543, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 410, y: 578, color: '#3126AE', size: 8, scale: 1 },
-  { x: 365, y: 608, color: '#FF3366', size: 8, scale: 1 },
-  { x: 453, y: 630, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 495, y: 215, color: '#FF3366', size: 8, scale: 1 },
-  { x: 453, y: 235, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 605, y: 435, color: '#FF3366', size: 8, scale: 1 },
-  { x: 640, y: 390, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 675, y: 300, color: '#FF3366', size: 8, scale: 1 },
-  { x: 710, y: 290, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 695, y: 465, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 660, y: 520, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 715, y: 620, color: '#3126AE', size: 8, scale: 1 },
-  { x: 785, y: 465, color: '#FF8B1A', size: 8, scale: 1 },
-  { x: 785, y: 355, color: '#FF8B1A', size: 8, scale: 1 },
-
-
+  { x: 90, y: 270, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 125, y: 300, color: "#3126AE", size: 8, scale: 1 },
+  { x: 235, y: 302, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 220, y: 345, color: "#FF3366", size: 8, scale: 1 },
+  { x: 190, y: 400, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 270, y: 380, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 310, y: 245, color: "#3126AE", size: 8, scale: 1 },
+  { x: 290, y: 180, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 355, y: 543, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 410, y: 578, color: "#3126AE", size: 8, scale: 1 },
+  { x: 365, y: 608, color: "#FF3366", size: 8, scale: 1 },
+  { x: 453, y: 630, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 495, y: 215, color: "#FF3366", size: 8, scale: 1 },
+  { x: 453, y: 235, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 605, y: 435, color: "#FF3366", size: 8, scale: 1 },
+  { x: 640, y: 390, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 675, y: 300, color: "#FF3366", size: 8, scale: 1 },
+  { x: 710, y: 290, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 695, y: 465, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 660, y: 520, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 715, y: 620, color: "#3126AE", size: 8, scale: 1 },
+  { x: 785, y: 465, color: "#FF8B1A", size: 8, scale: 1 },
+  { x: 785, y: 355, color: "#FF8B1A", size: 8, scale: 1 },
 ]);
 
 // 悬浮时放大
@@ -232,7 +357,7 @@ const resetDot = (index) => {
   width: 100%;
   text-align: center;
   margin: 0 0 210px;
-  background-image: url('../../assets/index/渐变矩形.png');
+  background-image: url("../../assets/index/渐变矩形.png");
   background-repeat: no-repeat;
   /* 通常需要这个 */
   min-height: 1920px;
@@ -313,7 +438,6 @@ const resetDot = (index) => {
   padding-top: 289.0003px;
 }
 
-
 .grid-item4 {
   width: 447.9994px;
   height: 391.0003px;
@@ -327,7 +451,6 @@ const resetDot = (index) => {
   /* 将内容对齐到底部 */
   justify-content: center;
   padding-top: 289.0003px;
-
 }
 
 .grid-item5 {
@@ -384,11 +507,9 @@ const resetDot = (index) => {
   }
 }
 
-
 .homeConet2 {
   display: flex;
   justify-content: center;
-  
 }
 
 .homeConet2_text {
@@ -400,7 +521,7 @@ const resetDot = (index) => {
   margin-bottom: 124px;
 
   span {
-    color: #F2BE45;
+    color: #f2be45;
   }
 }
 
@@ -413,7 +534,7 @@ const resetDot = (index) => {
   margin-bottom: 134.0006px;
 
   span {
-    color: #F2BE45;
+    color: #f2be45;
   }
 }
 
@@ -426,12 +547,11 @@ const resetDot = (index) => {
   margin-bottom: 40.9997px;
 
   span {
-    color: #F2BE45;
+    color: #f2be45;
   }
 }
 
 .homeConet02 {
-
   .homeConet02_img img {
     width: 100%;
     /* 图片宽度填满父容器 */
@@ -454,7 +574,7 @@ const resetDot = (index) => {
     min-width: 100px;
     max-height: 96px;
     min-height: 96px;
-    background-image: url('../../assets/index/logo (1).png');
+    background-image: url("../../assets/index/logo (1).png");
     background-size: 100% 100%;
     /* 背景图大小调整为与div一样大 */
     background-repeat: no-repeat;
@@ -470,9 +590,8 @@ const resetDot = (index) => {
     left: 309px;
   }
 
-
   .homeConetImg {
-    background-image: url('../../assets/index/矩形 1.png'); // This should be the dark blue background from your image
+    background-image: url("../../assets/index/矩形 1.png"); // This should be the dark blue background from your image
     background-size: cover; // Or 100% 100% if it's a specific shape
     background-position: center;
     background-repeat: no-repeat;
@@ -485,19 +604,19 @@ const resetDot = (index) => {
     // align-items: center;
     overflow: hidden; // Prevent markers from appearing outside if map is smaller
     max-height: 944px;
-    
+
     .homeConetImg-dot {
       // This is the actual world map image with continents/lines
       display: block;
       min-width: 1563px; // Make map responsive within its container
-        min-height: 707px;
+      min-height: 707px;
       max-width: 1563px; // Make map responsive within its container
       max-height: 707px;
       // height: auto; // Maintain aspect ratio
       object-fit: contain; // Ensure whole map is visible, or 'cover'
       // border: 1px solid red;
       margin-top: 140px;
-        margin-left: 200px;
+      margin-left: 200px;
     }
   }
 
@@ -513,8 +632,6 @@ const resetDot = (index) => {
       /* 旋转360度 */
     }
   }
-
-
 
   // .homeConet03_img {
   // width: 1314px;
@@ -535,7 +652,6 @@ const resetDot = (index) => {
   .dot:hover {
     opacity: 1;
   }
-
 }
 
 /* Styles for .homeConet03_box and its .item are replaced by .map-markers-overlay and .map-marker */
@@ -551,7 +667,6 @@ const resetDot = (index) => {
 }
 
 @keyframes floatUpDownAnimation {
-
   0%,
   100% {
     transform: translateY(0);
@@ -586,9 +701,9 @@ const resetDot = (index) => {
 
   span {
     font-family: Source Han Sans SC;
-      font-weight: bold;
-      font-size: 28px;
-      color: #F2BE45;
+    font-weight: bold;
+    font-size: 28px;
+    color: #f2be45;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
     /* Optional: text shadow for readability */
   }
@@ -610,7 +725,7 @@ const resetDot = (index) => {
   flex-direction: row;
   align-items: center;
   border: 1px solid transparent;
-  span{
+  span {
     margin-left: 16px;
   }
 }
@@ -634,7 +749,7 @@ const resetDot = (index) => {
   top: 310px;
   left: 1072px;
   border: 1px solid transparent;
-  span{
+  span {
     margin-top: 50px;
   }
 }
@@ -646,7 +761,7 @@ const resetDot = (index) => {
   flex-direction: row;
   align-items: center;
   border: 1px solid transparent;
-  span{
+  span {
     margin-left: 22px;
   }
 }
@@ -656,7 +771,7 @@ const resetDot = (index) => {
   min-width: 178px;
   max-width: 190px;
   top: 350px;
-  left:1227px;
+  left: 1227px;
   border: 1px solid transparent;
   span {
     margin-top: 41px;
@@ -674,7 +789,6 @@ const resetDot = (index) => {
   flex-direction: row;
   align-items: center;
   border: 1px solid transparent;
-  
 }
 
 /* Mainland China */
@@ -701,9 +815,7 @@ const resetDot = (index) => {
   /* 0.5s delay after appearing */
 }
 
-
 .item img {
-
   object-fit: contain;
   flex-shrink: 0;
   align-self: flex-start;
@@ -728,26 +840,26 @@ const resetDot = (index) => {
   max-width: 1326px;
   max-height: 650px;
   min-width: 1326px;
-    min-height: 650px;
+  min-height: 650px;
   margin: 0 280px;
   gap: 40px;
   border: 1px solid transparent;
 }
 
-.business-card1{
+.business-card1 {
   width: 512px;
   height: 594px;
   border: 1px solid transparent;
 }
 
-.game-card1{
+.game-card1 {
   width: 472px;
   height: 634px;
   margin-right: 33px;
   border: 1px solid transparent;
 }
 
-.homeConet04_box>div {
+.homeConet04_box > div {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -765,7 +877,7 @@ const resetDot = (index) => {
   // justify-content: space-between;
   padding: 0 60px;
   cursor: pointer;
-border: 1px solid transparent;
+  border: 1px solid transparent;
   .text {
     font-family: Source Han Sans SC;
     font-weight: 500;
@@ -804,7 +916,7 @@ border: 1px solid transparent;
   justify-content: space-between;
   padding: 0 60px;
   cursor: pointer;
-border: 1px solid transparent;
+  border: 1px solid transparent;
   .text {
     font-family: Source Han Sans SC;
     font-weight: 500;
@@ -876,8 +988,8 @@ border: 1px solid transparent;
   font-size: 30px;
   display: inline-flex;
   align-items: center;
-  background-color: #FFFFFF;
-  border: .0521vw #F2BE45 solid;
+  background-color: #ffffff;
+  border: 0.0521vw #f2be45 solid;
 }
 
 .custom-icon {
@@ -899,7 +1011,6 @@ border: 1px solid transparent;
 
 /* 浮动动画 */
 @keyframes float {
-
   0%,
   100% {
     transform: translateY(0);
@@ -912,7 +1023,6 @@ border: 1px solid transparent;
 
 /* 新增：上下移动动画 */
 @keyframes floatUpDown {
-
   0%,
   100% {
     transform: translateY(0);
@@ -922,7 +1032,6 @@ border: 1px solid transparent;
     transform: translateY(-10px);
   }
 }
-
 
 /* 瞬间放大还原动画 */
 @keyframes bounce {
@@ -954,5 +1063,89 @@ border: 1px solid transparent;
   // you might need to set it on .homeConetImg or .homeConet03
   // For example, if 矩形 1.png is just a blue rectangle, and 地图.png is transparent with just continents/lines:
   // .homeConetImg { background-color: #0A2540; } // Example dark blue
+}
+.homeConet05 {
+  width: 1305px;
+  margin: auto;
+  border: 1px solid transparent;
+}
+.homeConet05_title {
+  text-align: center;
+  margin-bottom: 100px;
+  h2 {
+    font-family: Alibaba PuHuiTi;
+    font-weight: bold;
+    font-size: 50px;
+    color: #000000;
+  }
+}
+
+.hub-showcase {
+  position: relative; // 使 overlay 能够相对于视频定位
+  width: 1300px;
+  height: 749px;
+  // margin:auto;
+  left: 0px;
+  margin-bottom: 176px;
+  border: 1px solid transparent;
+}
+
+.hub-showcase video {
+  width: 1300px;
+  height: 749px;
+  cursor: pointer;
+  display: block; // 移除视频底部的空白间隙
+  // object-fit: contain;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  opacity: 0;
+  /* 默认隐藏 */
+  transition: opacity 0.3s ease;
+  /* 添加淡入淡出过渡效果 */
+}
+
+/* 当鼠标悬停在hub-showcase区域时显示播放控制 */
+.hub-showcase:hover .video-overlay {
+  opacity: 1;
+}
+/* 确保静音按钮始终可见 */
+.mute-btn {
+  position: absolute;
+  top: 28.8px;
+  right: 28.8px;
+  width: 57.6px;
+  height: 57.6px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    rgba(84, 120, 141, 0.8),
+    rgba(84, 120, 141, 0.6)
+  );
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2),
+    0 2.0006px 8.0006px rgba(0, 0, 0, 0.1),
+    inset 0 1.0003px 0 rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  color: #333;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 10;
+  opacity: 1;
+  /* 静音按钮始终可见 */
+  border: 1px solid rgba(255, 255, 255, 0.2);
 }
 </style>
